@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Lista de Pedidos</h2>
+<ul>
+    {% for order in orders %}
+        <li>
+            {{ order.customer_name }} - {{ order.description }}
+            <a href="{{ url_for('orders.edit_order_view', order_id=order.id) }}">Editar</a> |
+            <a href="{{ url_for('orders.delete_order_view', order_id=order.id) }}">Excluir</a>
+        </li>
+    {% endfor %}
+</ul>
+{% endblock %}

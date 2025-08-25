@@ -1,0 +1,24 @@
+flask_orders/
+│── app/                     # Pasta principal do app
+│   ├── __init__.py          # Criação da app Flask
+│   ├── extensions.py        # Configurações extras (ex: DB, login)
+│   ├── models.py            # Definição dos modelos (ORM)
+│   ├── schemas.py           # (opcional) Para serialização (Marshmallow)
+│   ├── services/            # Regras de negócio (camada de service)
+│   │   └── order_service.py
+│   ├── repositories/        # Camada de acesso ao banco
+│   │   └── order_repository.py
+│   ├── routes/              # Rotas (controladores)
+│   │   └── order_routes.py
+│   ├── templates/           # HTMLs (se for usar Jinja2)
+│   │   └── orders.html
+│   └── static/              # CSS, JS, imagens
+│
+├── migrations/              # Controle de migrações do banco
+│
+├── tests/                   # Testes unitários e de integração
+│
+├── .env                     # Configurações de ambiente
+├── config.py                # Configurações da aplicação
+├── requirements.txt         # Dependências
+└── run.py                   # Ponto de entrada da aplicação
